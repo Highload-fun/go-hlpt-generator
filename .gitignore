@@ -1,0 +1,6 @@
+/tasks.jsonl
+examples/todo/tasks.jsonl
+
+# IDE
+*.iml
+.idea/
